@@ -88,8 +88,8 @@
           "@type": "OfferCatalog",
           "name": "Pipotone (pote) - novidade exclusiva",
           "itemListElement": [
-            { "@type": "Offer", "priceCurrency": "BRL", "price": "40.00", "itemOffered": { "@type": "Product", "name": "Pipotone Pote P", "description": "Panetone, creme branco e pipoca gourmet em camadas" } },
-            { "@type": "Offer", "priceCurrency": "BRL", "price": "55.00", "itemOffered": { "@type": "Product", "name": "Pipotone Pote M", "description": "Panetone, creme branco e pipoca gourmet em camadas" } }
+            { "@type": "Offer", "priceCurrency": "BRL", "price": "40.00", "itemOffered": { "@type": "Product", "name": "Pipotone Pote P (500 ml)", "description": "Panetone, creme branco e pipoca gourmet em camadas" } },
+            { "@type": "Offer", "priceCurrency": "BRL", "price": "55.00", "itemOffered": { "@type": "Product", "name": "Pipotone Pote M (1 litro)", "description": "Panetone, creme branco e pipoca gourmet em camadas" } }
           ]
         }
       ]
@@ -283,8 +283,7 @@
           <p class="pt-mao">o panetone virou pipoca ♥</p>
           <h2 class="pt-titulo" id="pipotoneTitulo">Pipo<span>tone</span></h2>
           <p class="pt-desc">
-            A nossa criação mais nova, feita só aqui: pedaços de panetone macio, creme branquinho
-            e pipoca gourmet crocante, montados em camadas num pote pra comer de colher.
+            Panetone macio, creme branquinho e pipoca gourmet crocante, em camadas, num pote pra comer de colher.
           </p>
 
           <!-- corte do pote: as três camadas -->
@@ -1336,9 +1335,10 @@
 
     /* ===== Pipotone: novidade exclusiva, vendida em pote P e M ===== */
     const PIPOTONE_PRECOS = { P: 40.00, M: 55.00 };
+    const PIPOTONE_VOLUMES = { P: "500 ml", M: "1 litro" };
     const pipotoneState = { size: "M", qty: 1 };
 
-    function nomeDoPipotone(size){ return `Pipotone • Pote ${size}`; }
+    function nomeDoPipotone(size){ return `Pipotone • Pote ${size} (${PIPOTONE_VOLUMES[size]})`; }
 
     function atualizarPipotone(){
       document.querySelectorAll("#pipotoneTamanhos [data-size]").forEach((b) => {
@@ -1352,7 +1352,7 @@
       const caixa = document.getElementById("pipotoneTamanhos");
       if(!caixa) return;
       caixa.innerHTML = Object.keys(PIPOTONE_PRECOS).map((t) =>
-        `<button type="button" data-size="${t}"><small>Pote</small><b>${t}</b><em>${formatBRL(PIPOTONE_PRECOS[t])}</em></button>`
+        `<button type="button" data-size="${t}"><small>Pote ${PIPOTONE_VOLUMES[t]}</small><b>${t}</b><em>${formatBRL(PIPOTONE_PRECOS[t])}</em></button>`
       ).join("");
       caixa.addEventListener("click", (e) => {
         const b = e.target.closest("[data-size]");
@@ -1554,7 +1554,7 @@
 
       addGroup("Pipotone (novidade exclusiva)", pipotones
         .sort((a,b)=>a.size.localeCompare(b.size))
-        .map(p => `${p.qty}x Pipotone - Pote ${p.size} (un: ${formatBRL(p.price)})`)
+        .map(p => `${p.qty}x Pipotone - Pote ${p.size} (${PIPOTONE_VOLUMES[p.size]}) (un: ${formatBRL(p.price)})`)
       );
 
       addGroup("Baldes", buckets
