@@ -1991,3 +1991,18 @@ html{ scroll-behavior: smooth; }
   .pt-qtd{ flex: 0 0 118px; }
   .pt-adicionar{ font-size: 10.5px; letter-spacing: .6px; padding: 10px 8px; }
 }
+
+/* Menu de cima: com o link do Pipotone, entre 821 e ~1180 px os links
+   passavam da largura da tela. Aperta espaçamentos nessa faixa. */
+@media (max-width: 1180px) and (min-width: 821px){
+  .nav-wrap{ gap: 10px; padding-left: 14px; padding-right: 14px; }
+  .nav-group{ gap: 4px; }
+  .nav-link{ padding: 8px 6px; letter-spacing: .6px; font-size: 11.5px; }
+  .nav-pipotone span{ display: none; }
+}
+@media (max-width: 1020px) and (min-width: 821px){
+  .brand-text .sub{ display: none; }
+  .brand-text .title{ font-size: 14px; }
+  .nav-group.right .nav-link{ display: none; } /* "Contato": o botão do WhatsApp ao lado faz o mesmo */
+}
+@media (max-width: 640px){ .pts-polaroide{ margin-right: 6px; } }

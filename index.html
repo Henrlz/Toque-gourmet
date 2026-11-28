@@ -1638,7 +1638,7 @@
 
       // quem procura panetone/pipotone encontra a novidade
       const secaoPipotone = document.getElementById("pipotone");
-      if(secaoPipotone && query.length >= 3 && normalizeSearch("pipotone panetone natal novidade").includes(query)){
+      if(secaoPipotone && query.length >= 3 && normalizeSearch("pipotone panetone").includes(query)){
         if(totalMatches === 0) secaoPipotone.scrollIntoView({ behavior: "smooth", block: "start" });
         totalMatches++;
       }
