@@ -14,7 +14,7 @@
 
    Ao publicar mudança em arquivo estático, suba o VERSAO para os antigos
    serem descartados. */
-const VERSAO = 'tg-v13';
+const VERSAO = 'tg-v14';
 const CACHE_PAGINAS = `${VERSAO}-paginas`;
 const CACHE_ESTATICOS = `${VERSAO}-estaticos`;
 

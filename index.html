@@ -83,6 +83,14 @@
             { "@type": "Offer", "priceCurrency": "BRL", "price": "45.00", "itemOffered": { "@type": "Product", "name": "Balde M (1 litro)" } },
             { "@type": "Offer", "priceCurrency": "BRL", "price": "60.00", "itemOffered": { "@type": "Product", "name": "Balde G (1,5 litros)" } }
           ]
+        },
+        {
+          "@type": "OfferCatalog",
+          "name": "Pipotone (pote) - novidade exclusiva",
+          "itemListElement": [
+            { "@type": "Offer", "priceCurrency": "BRL", "price": "40.00", "itemOffered": { "@type": "Product", "name": "Pipotone Pote P", "description": "Panetone, creme branco e pipoca gourmet em camadas" } },
+            { "@type": "Offer", "priceCurrency": "BRL", "price": "55.00", "itemOffered": { "@type": "Product", "name": "Pipotone Pote M", "description": "Panetone, creme branco e pipoca gourmet em camadas" } }
+          ]
         }
       ]
     }
@@ -103,6 +111,7 @@
     <div class="nav-wrap">
       <div class="nav-group left">
         <a class="nav-link" href="#home">Home</a>
+        <a class="nav-link nav-pipotone" href="#pipotone">Pipotone <span>novo</span></a>
         <a class="nav-link" href="#sabores">Sabores</a>
         <a class="nav-link" href="#baldes">Baldes</a>
         <a class="nav-link" href="#eventos">Eventos</a>
@@ -150,6 +159,7 @@
 
   <nav class="mobile-nav" id="mobileNav">
     <a class="nav-link" href="#home">Home</a>
+    <a class="nav-link nav-pipotone" href="#pipotone">Pipotone <span>novo</span></a>
     <a class="nav-link" href="#sabores">Sabores</a>
     <a class="nav-link" href="#baldes">Baldes</a>
     <a class="nav-link" href="#eventos">Eventos</a>
@@ -163,8 +173,27 @@
     <div class="hero-banner">
       <div class="hero-image" aria-label="Painel">
 
+        <!-- SLIDE 0: lançamento do Pipotone (novidade exclusiva) -->
+        <div class="slide active slide-pipotone" data-slide="0">
+          <span class="pt-brilho b1" aria-hidden="true"></span>
+          <span class="pt-brilho b2" aria-hidden="true"></span>
+          <span class="pt-brilho b3" aria-hidden="true"></span>
+          <div class="pt-slide-faixa">
+            <div class="pt-slide-texto">
+              <p class="pt-slide-selo">✦ Lançamento exclusivo ✦</p>
+              <h2>O panetone virou pipoca: <span class="pt-ouro">Pipotone</span></h2>
+              <p class="pt-slide-sub">Panetone, creme branquinho e pipoca gourmet em camadas, no pote.</p>
+              <a class="pt-slide-botao" href="#pipotone">Quero provar →</a>
+            </div>
+            <div class="pt-slide-foto" aria-hidden="true">
+              <img src="pipotone-mini.jpg" alt="" width="480" height="480" decoding="async">
+              <span class="pt-slide-novo">novo!</span>
+            </div>
+          </div>
+        </div>
+
         <!-- SLIDE 1: no mesmo estilo do iFood — fotos reais + texto de verdade -->
-        <div class="slide active slide-felicidade" data-slide="0">
+        <div class="slide slide-felicidade" data-slide="1">
           <div class="felicidade-faixa">
             <div class="felicidade-texto">
               <p class="felicidade-mao">feito com amor para você ♥</p>
@@ -183,7 +212,7 @@
         </div>
 
         <!-- SLIDE 2: iFood — a foto da dona da loja + texto de verdade (não imagem) -->
-        <div class="slide slide-ifood" data-slide="1">
+        <div class="slide slide-ifood" data-slide="2">
           <div class="ifood-faixa">
             <img class="ifood-foto" src="ifood-dona.jpg" alt="A dona da Toque Gourmet mostrando a loja no celular" decoding="async">
             <div class="ifood-texto">
@@ -213,6 +242,75 @@
       </div>
     </div>
 
+  </section>
+
+  <!-- PIPOTONE: novidade exclusiva (pote P e M) -->
+  <section class="pipotone" id="pipotone" aria-labelledby="pipotoneTitulo">
+    <div class="pt-caixa">
+      <div class="pt-fita" aria-hidden="true">
+        <div class="pt-fita-trilho">
+          <span>Novidade ✦ Edição exclusiva ✦ Só na Toque Gourmet ✦ Por tempo limitado ✦ </span>
+          <span>Novidade ✦ Edição exclusiva ✦ Só na Toque Gourmet ✦ Por tempo limitado ✦ </span>
+        </div>
+      </div>
+
+      <div class="pt-grade">
+        <div class="pt-vitrine">
+          <div class="pt-halo" aria-hidden="true"></div>
+          <figure class="pt-foto">
+            <img src="pipotone.jpg" width="900" height="900" loading="lazy" decoding="async"
+                 alt="Pote de Pipotone: camadas de panetone, creme branco e pipoca gourmet, com o adesivo da Toque Gourmet Especial">
+          </figure>
+          <svg class="pt-selo" viewBox="0 0 120 120" aria-hidden="true">
+            <defs><path id="ptCirculo" d="M60 60 m-44 0 a44 44 0 1 1 88 0 a44 44 0 1 1 -88 0"/></defs>
+            <circle cx="60" cy="60" r="58" fill="#7a1f24"/>
+            <circle cx="60" cy="60" r="53" fill="none" stroke="#f2c14e" stroke-width="1" stroke-dasharray="2 3"/>
+            <g class="pt-selo-giro">
+              <text font-family="Poppins, sans-serif" font-size="10.5" font-weight="700" letter-spacing="2.6" fill="#f7dc8e">
+                <textPath href="#ptCirculo">EXCLUSIVO ✦ LANÇAMENTO ✦ EXCLUSIVO ✦ LANÇAMENTO ✦</textPath>
+              </text>
+            </g>
+            <text x="60" y="58" text-anchor="middle" font-family="Caveat, cursive" font-size="27" font-weight="700" fill="#fff">novo!</text>
+            <text x="60" y="74" text-anchor="middle" font-family="Poppins, sans-serif" font-size="7.5" letter-spacing="1.5" fill="#f7dc8e">EDIÇÃO DE NATAL</text>
+          </svg>
+          <span class="pt-brilho b1" aria-hidden="true"></span>
+          <span class="pt-brilho b2" aria-hidden="true"></span>
+          <span class="pt-brilho b3" aria-hidden="true"></span>
+          <span class="pt-brilho b4" aria-hidden="true"></span>
+        </div>
+
+        <div class="pt-info">
+          <p class="pt-mao">o panetone virou pipoca ♥</p>
+          <h2 class="pt-titulo" id="pipotoneTitulo">Pipo<span>tone</span></h2>
+          <p class="pt-desc">
+            A nossa criação mais nova, feita só aqui: pedaços de panetone macio, creme branquinho
+            e pipoca gourmet crocante, montados em camadas num pote pra comer de colher.
+          </p>
+
+          <!-- corte do pote: as três camadas -->
+          <ol class="pt-camadas" aria-label="As camadas do Pipotone">
+            <li class="c-creme"><span class="pt-faixa" aria-hidden="true"></span><span><b>Creme branquinho</b> cremoso, por cima e no meio</span></li>
+            <li class="c-panetone"><span class="pt-faixa" aria-hidden="true"></span><span><b>Panetone de verdade</b> em pedaços generosos</span></li>
+            <li class="c-pipoca"><span class="pt-faixa" aria-hidden="true"></span><span><b>Pipoca gourmet</b> crocante, do nosso jeito</span></li>
+          </ol>
+
+          <div class="pt-compra">
+            <div class="pt-tamanhos" id="pipotoneTamanhos" role="group" aria-label="Tamanho do pote"></div>
+            <div class="pt-linha">
+              <div class="bucket-qty pt-qtd">
+                <button type="button" class="bucket-qty-btn" onclick="mudarQtdPipotone(-1)" aria-label="Diminuir quantidade">−</button>
+                <input id="pipotoneQtd" class="qty-input" type="number" min="1" value="1" aria-label="Quantidade de potes" />
+                <button type="button" class="bucket-qty-btn" onclick="mudarQtdPipotone(1)" aria-label="Aumentar quantidade">+</button>
+              </div>
+              <button class="pt-botao" type="button" onclick="addPipotoneToCart(this)">
+                Quero o meu • <span id="pipotoneTotal">R$ 55,00</span>
+              </button>
+            </div>
+            <p class="pt-aviso">Edição de Natal, por tempo limitado. Peça já o seu!</p>
+          </div>
+        </div>
+      </div>
+    </div>
   </section>
 
   <!-- SABORES -->
@@ -1236,6 +1334,61 @@
       pularBadge();
     }
 
+    /* ===== Pipotone: novidade exclusiva, vendida em pote P e M ===== */
+    const PIPOTONE_PRECOS = { P: 40.00, M: 55.00 };
+    const pipotoneState = { size: "M", qty: 1 };
+
+    function nomeDoPipotone(size){ return `Pipotone • Pote ${size}`; }
+
+    function atualizarPipotone(){
+      document.querySelectorAll("#pipotoneTamanhos [data-size]").forEach((b) => {
+        b.setAttribute("aria-pressed", String(b.getAttribute("data-size") === pipotoneState.size));
+      });
+      const total = document.getElementById("pipotoneTotal");
+      if(total) total.textContent = formatBRL(PIPOTONE_PRECOS[pipotoneState.size] * pipotoneState.qty);
+    }
+
+    function initPipotone(){
+      const caixa = document.getElementById("pipotoneTamanhos");
+      if(!caixa) return;
+      caixa.innerHTML = Object.keys(PIPOTONE_PRECOS).map((t) =>
+        `<button type="button" data-size="${t}"><small>Pote</small><b>${t}</b><em>${formatBRL(PIPOTONE_PRECOS[t])}</em></button>`
+      ).join("");
+      caixa.addEventListener("click", (e) => {
+        const b = e.target.closest("[data-size]");
+        if(!b) return;
+        pipotoneState.size = b.getAttribute("data-size");
+        atualizarPipotone();
+      });
+      document.getElementById("pipotoneQtd").addEventListener("input", (e) => {
+        const v = parseInt(e.target.value || "1", 10);
+        pipotoneState.qty = Number.isFinite(v) ? Math.max(1, v) : 1;
+        e.target.value = pipotoneState.qty;
+        atualizarPipotone();
+      });
+      atualizarPipotone();
+    }
+
+    function mudarQtdPipotone(delta){
+      pipotoneState.qty = Math.max(1, pipotoneState.qty + delta);
+      document.getElementById("pipotoneQtd").value = pipotoneState.qty;
+      atualizarPipotone();
+    }
+
+    function addPipotoneToCart(origem){
+      const size = pipotoneState.size;
+      const key = `pipotone:${size}`;
+      if(!cart[key]) cart[key] = { key, type: "pipotone", size, qty: 0, price: PIPOTONE_PRECOS[size] };
+      cart[key].price = PIPOTONE_PRECOS[size];
+      cart[key].qty += pipotoneState.qty;
+      updateCartUI();
+      openCart();
+      pipocaVoando(origem);
+      pularBadge();
+    }
+
+    initPipotone();
+
     function incQty(key){
       if(!cart[key]) return;
       cart[key].qty += 1;
@@ -1265,7 +1418,7 @@
         let unit = 0;
         if(item.type === "product"){
           unit = catalog[item.productId]?.price ?? 0;
-        } else if(item.type === "bucket"){
+        } else if(item.type === "bucket" || item.type === "pipotone"){
           unit = item.price ?? 0;
         }
         total += unit * item.qty;
@@ -1304,6 +1457,10 @@
           name = prod?.name ?? "Produto";
           meta = `Saquinho ${prod?.grams ?? 100}g • ${prod?.category ?? "—"}`;
           unitPrice = prod?.price ?? 0;
+        } else if(item.type === "pipotone"){
+          name = nomeDoPipotone(item.size);
+          meta = "Novidade exclusiva • panetone + creme + pipoca";
+          unitPrice = item.price ?? 0;
         } else {
           name = nomeDoBalde(item.size);
           meta = `Sabores: ${item.flavors.join(" + ")}`;
@@ -1364,6 +1521,7 @@
       const trad = [];
       const vip = [];
       const buckets = [];
+      const pipotones = [];
 
       for(const item of items){
         if(item.type === "product"){
@@ -1371,6 +1529,8 @@
           const obj = { name: prod.name, qty: item.qty, price: prod.price, grams: prod.grams };
           if(prod.category === "Tradicional") trad.push(obj);
           else vip.push(obj);
+        } else if(item.type === "pipotone"){
+          pipotones.push(item);
         } else {
           buckets.push({ size: item.size, flavors: item.flavors, qty: item.qty, price: item.price });
         }
@@ -1390,6 +1550,11 @@
       addGroup("Saquinhos VIP (100g)", vip
         .sort((a,b)=>a.name.localeCompare(b.name))
         .map(x => `${x.qty}x ${x.name} (${x.grams}g) (un: ${formatBRL(x.price)})`)
+      );
+
+      addGroup("Pipotone (novidade exclusiva)", pipotones
+        .sort((a,b)=>a.size.localeCompare(b.size))
+        .map(p => `${p.qty}x Pipotone - Pote ${p.size} (un: ${formatBRL(p.price)})`)
       );
 
       addGroup("Baldes", buckets
@@ -1504,6 +1669,13 @@
           setTrayHeight(tray, true);
         }
       });
+
+      // quem procura panetone/pipotone encontra a novidade
+      const secaoPipotone = document.getElementById("pipotone");
+      if(secaoPipotone && query.length >= 3 && normalizeSearch("pipotone panetone natal novidade").includes(query)){
+        if(totalMatches === 0) secaoPipotone.scrollIntoView({ behavior: "smooth", block: "start" });
+        totalMatches++;
+      }
 
       if(totalMatches === 0){
         status.textContent = `Nenhum sabor encontrado para "${rawQuery}".`;
