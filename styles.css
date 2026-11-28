@@ -2006,3 +2006,25 @@ html{ scroll-behavior: smooth; }
   .nav-group.right .nav-link{ display: none; } /* "Contato": o botão do WhatsApp ao lado faz o mesmo */
 }
 @media (max-width: 640px){ .pts-polaroide{ margin-right: 6px; } }
+
+/* Quantidade do Pipotone: as setinhas do navegador cobriam o número.
+   O − e o + ao lado já fazem esse papel. */
+.pt-qtd .qty-input{ -moz-appearance: textfield; appearance: textfield; padding: 0 4px; min-width: 40px; font-size: 14px; }
+.pt-qtd .qty-input::-webkit-outer-spin-button,
+.pt-qtd .qty-input::-webkit-inner-spin-button{ -webkit-appearance: none; margin: 0; }
+.pt-qtd{ flex: 0 0 128px; }
+.pt-compra{ width: 330px; }
+@media (max-width: 900px){ .pt-compra{ width: auto; } }
+@media (max-width: 520px){ .pt-qtd{ flex: 0 0 120px; } }
+@media (max-width: 520px){ .pt-qtd{ flex: 0 0 126px; gap: 4px; } .pt-qtd .bucket-qty-btn{ width: 38px; } }
+.pt-tamanhos span, .pt-tamanhos em{ white-space: nowrap; }
+@media (max-width: 380px){
+  .pt-tamanhos button{ gap: 4px; padding: 7px 3px; }
+  .pt-tamanhos b{ font-size: 15px; }
+  .pt-tamanhos span{ font-size: 10.5px; }
+  .pt-tamanhos em{ font-size: 11.5px; }
+  .pt-qtd{ flex: 0 0 118px; }
+  .pt-qtd .bucket-qty-btn{ width: 34px; }
+  .pt-adicionar{ font-size: 10px; letter-spacing: .3px; padding: 10px 6px; }
+}
+@media (max-width: 380px){ .pt-adicionar{ white-space: normal; line-height: 1.25; letter-spacing: .4px; } }
